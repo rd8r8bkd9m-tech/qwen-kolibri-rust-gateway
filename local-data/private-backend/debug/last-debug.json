@@ -1,0 +1,186 @@
+{
+  "request_id": "6609cd0b-a03c-4c9b-9901-45ca758a0663",
+  "started_at": "2026-05-12T15:24:42.378Z",
+  "url": "https://chat.qwen.ai/api/v2/chat/completions?chat_id=be7a80d4-482a-4dcd-8f76-89851d65c723",
+  "model": "qwen3.6-plus",
+  "requested_model": "qwen3.6-plus",
+  "upstream_model": "qwen3.6-plus",
+  "stream_requested": true,
+  "compatibility_mode": true,
+  "chat_id": "be7a80d4-482a-4dcd-8f76-89851d65c723",
+  "parent_id_before": "3f3c5337-0648-403a-9e60-b6db7cbc2215",
+  "cooldown_ms": 0,
+  "events": [
+    {
+      "kind": "created",
+      "text_len": 0,
+      "finished": false
+    },
+    {
+      "kind": "other",
+      "text_len": 0,
+      "finished": false
+    },
+    {
+      "kind": "other",
+      "text_len": 0,
+      "finished": false
+    },
+    {
+      "kind": "other",
+      "text_len": 0,
+      "finished": false
+    },
+    {
+      "kind": "other",
+      "text_len": 0,
+      "finished": false
+    },
+    {
+      "kind": "thinking_summary",
+      "text_len": 0,
+      "finished": false
+    },
+    {
+      "kind": "thinking_summary",
+      "text_len": 0,
+      "finished": false
+    },
+    {
+      "kind": "finished",
+      "text_len": 0,
+      "finished": true
+    },
+    {
+      "kind": "answer",
+      "text_len": 12,
+      "finished": false
+    },
+    {
+      "kind": "answer",
+      "text_len": 16,
+      "finished": false
+    },
+    {
+      "kind": "answer",
+      "text_len": 21,
+      "finished": false
+    },
+    {
+      "kind": "answer",
+      "text_len": 18,
+      "finished": false
+    },
+    {
+      "kind": "answer",
+      "text_len": 9,
+      "finished": false
+    },
+    {
+      "kind": "answer",
+      "text_len": 16,
+      "finished": false
+    },
+    {
+      "kind": "answer",
+      "text_len": 11,
+      "finished": false
+    },
+    {
+      "kind": "answer",
+      "text_len": 13,
+      "finished": false
+    },
+    {
+      "kind": "answer",
+      "text_len": 16,
+      "finished": false
+    },
+    {
+      "kind": "answer",
+      "text_len": 20,
+      "finished": false
+    },
+    {
+      "kind": "answer",
+      "text_len": 23,
+      "finished": false
+    },
+    {
+      "kind": "answer",
+      "text_len": 14,
+      "finished": false
+    },
+    {
+      "kind": "answer",
+      "text_len": 11,
+      "finished": false
+    },
+    {
+      "kind": "answer",
+      "text_len": 17,
+      "finished": false
+    },
+    {
+      "kind": "answer",
+      "text_len": 22,
+      "finished": false
+    },
+    {
+      "kind": "answer",
+      "text_len": 13,
+      "finished": false
+    },
+    {
+      "kind": "answer",
+      "text_len": 8,
+      "finished": false
+    },
+    {
+      "kind": "answer",
+      "text_len": 10,
+      "finished": false
+    },
+    {
+      "kind": "answer",
+      "text_len": 21,
+      "finished": false
+    },
+    {
+      "kind": "answer",
+      "text_len": 20,
+      "finished": false
+    },
+    {
+      "kind": "answer",
+      "text_len": 4,
+      "finished": false
+    },
+    {
+      "kind": "answer",
+      "text_len": 0,
+      "finished": false
+    },
+    {
+      "kind": "answer",
+      "text_len": 0,
+      "finished": false
+    },
+    {
+      "kind": "finished",
+      "text_len": 0,
+      "finished": true
+    }
+  ],
+  "final_text": "{\"tool_calls\":[{\"name\":\"read_file\",\"arguments\":{\"file_path\":\"/Users/kolibri/Downloads/qwen-kolibri-rust-gateway/.gitignore\"}},{\"name\":\"run_shell_command\",\"arguments\":{\"command\":\"git init && git add -A && git status --short\",\"description\":\"Инициализация git-репозитория и добавление файлов\",\"is_background\":false}}]}",
+  "upstream_status": 200,
+  "upstream_content_type": "text/event-stream; charset=utf-8",
+  "upstream_attempt": 1,
+  "first_chunk_ms": 6,
+  "first_answer_ms": 50847,
+  "collect_total_ms": 52445,
+  "finished_at": "2026-05-12T15:25:36.038Z",
+  "saw_answer": true,
+  "upstream_finished_signal": true,
+  "parent_id_after": "58e8cce1-e58b-441e-a173-bc4ca650409e"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "qwen-kolibri-rust-gateway",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Kolibri Rust OpenAI-compatible gateway launcher for Qwen Code CLI",
+  "bin": {
+    "qwen-local": "bin/qwen-local"
+  },
+  "scripts": {
+    "check": "cargo check && bash -n scripts/run_qwen_code.sh && bash -n bin/qwen-local",
+    "build": "cargo build --release",
+    "start": "cargo run",
+    "bench": "bash scripts/bench_aikit_vs_gateway.sh"
+  },
+  "license": "MIT"
+}

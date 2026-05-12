@@ -1,0 +1,64 @@
+data: {"response.created":{"chat_id": "be7a80d4-482a-4dcd-8f76-89851d65c723", "parent_id": "b3e6e9de-bbd0-497a-afdf-345c4b985e23", "response_id":"58e8cce1-e58b-441e-a173-bc4ca650409e", "response_index": "0"}} 
+
+data: {"response.info": {"action": "keep_alive", "chat_id": "be7a80d4-482a-4dcd-8f76-89851d65c723", "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "timestamp": 1778599493}}
+
+data: {"response.info": {"action": "keep_alive", "chat_id": "be7a80d4-482a-4dcd-8f76-89851d65c723", "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "timestamp": 1778599503}}
+
+data: {"response.info": {"action": "keep_alive", "chat_id": "be7a80d4-482a-4dcd-8f76-89851d65c723", "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "timestamp": 1778599513}}
+
+data: {"response.info": {"action": "keep_alive", "chat_id": "be7a80d4-482a-4dcd-8f76-89851d65c723", "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "timestamp": 1778599523}}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": "", "phase": "thinking_summary", "extra": {"summary_title": {"content": ["检查发现当前目录并非有效的版本控制仓库。"]}, "summary_thought": {"content": ["我确认了系统提示，表明该路径下不存在初始化的版本控制结构。  \n因此，任何与版本管理相关的操作都无法执行。  \n这说明需要先进行初始化或确认正确的项目路径。"]}}, "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 54, "characters": 0, "total_tokens": 259268, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 52, "text_tokens": 54}}, "timestamp": 1778599533}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": "", "phase": "thinking_summary", "extra": {"summary_title": {"content": ["检查发现当前目录并非有效的版本控制仓库。"]}, "summary_thought": {"content": ["我确认了系统提示，表明该路径下不存在初始化的版本控制结构。  \n因此，任何与版本管理相关的操作都无法执行。  \n这说明需要先进行初始化或确认正确的项目路径。"]}}, "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 146, "characters": 0, "total_tokens": 259360, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 146}}, "timestamp": 1778599534}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": "", "phase": "thinking_summary", "status": "finished"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "timestamp": 1778599534}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": "{\"tool_calls", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 146, "characters": 0, "total_tokens": 259360, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 146}}, "timestamp": 1778599534}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": "\":[{\"name\":\"read", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 150, "characters": 0, "total_tokens": 259364, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 150}}, "timestamp": 1778599534}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": "_file\",\"arguments\":{\"", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 154, "characters": 0, "total_tokens": 259368, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 154}}, "timestamp": 1778599534}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": "file_path\":\"/Users", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 158, "characters": 0, "total_tokens": 259372, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 158}}, "timestamp": 1778599534}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": "/kolibri/", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 162, "characters": 0, "total_tokens": 259376, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 162}}, "timestamp": 1778599534}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": "Downloads/qwen-k", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 166, "characters": 0, "total_tokens": 259380, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 166}}, "timestamp": 1778599534}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": "olibri-rust", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 170, "characters": 0, "total_tokens": 259384, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 170}}, "timestamp": 1778599534}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": "-gateway/.git", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 174, "characters": 0, "total_tokens": 259388, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 174}}, "timestamp": 1778599534}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": "ignore\"}},{\"name", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 178, "characters": 0, "total_tokens": 259392, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 178}}, "timestamp": 1778599534}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": "\":\"run_shell_command", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 182, "characters": 0, "total_tokens": 259396, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 182}}, "timestamp": 1778599535}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": "\",\"arguments\":{\"command", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 186, "characters": 0, "total_tokens": 259400, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 186}}, "timestamp": 1778599535}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": "\":\"git init &&", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 190, "characters": 0, "total_tokens": 259404, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 190}}, "timestamp": 1778599535}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": " git add -A", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 194, "characters": 0, "total_tokens": 259408, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 194}}, "timestamp": 1778599535}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": " && git status --", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 198, "characters": 0, "total_tokens": 259412, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 198}}, "timestamp": 1778599535}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": "short\",\"description\":\"", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 202, "characters": 0, "total_tokens": 259416, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 202}}, "timestamp": 1778599535}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": "Инициализация", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 206, "characters": 0, "total_tokens": 259420, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 206}}, "timestamp": 1778599535}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": " git-реп", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 210, "characters": 0, "total_tokens": 259424, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 210}}, "timestamp": 1778599535}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": "озитория и", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 214, "characters": 0, "total_tokens": 259428, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 214}}, "timestamp": 1778599535}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": " добавление файлов\",\"", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 218, "characters": 0, "total_tokens": 259432, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 218}}, "timestamp": 1778599535}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": "is_background\":false", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 222, "characters": 0, "total_tokens": 259436, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 222}}, "timestamp": 1778599535}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": "}}]}", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 224, "characters": 0, "total_tokens": 259438, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 224}}, "timestamp": 1778599535}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": "", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 224, "characters": 0, "total_tokens": 259438, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 224}}, "timestamp": 1778599535}
+
+data: {"choices": [{"delta": {"role": "assistant", "content": "", "phase": "answer", "status": "typing"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e", "usage": {"input_tokens": 259214, "output_tokens": 224, "characters": 0, "total_tokens": 259438, "input_tokens_details": {"text_tokens": 259214}, "output_tokens_details": {"reasoning_tokens": 138, "text_tokens": 224}}, "timestamp": 1778599535}
+
+data: {"choices": [{"delta": {"content": "", "role": "assistant", "status": "finished", "phase": "answer"}}], "response_id": "58e8cce1-e58b-441e-a173-bc4ca650409e"}
+

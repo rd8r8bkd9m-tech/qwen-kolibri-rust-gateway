@@ -1,0 +1,28 @@
+{
+  "general": {
+    "language": "ru-RU"
+  },
+  "modelProviders": {
+    "openai": [
+      {
+        "id": "qwen/qwen3.6-plus",
+        "name": "qwen/qwen3.6-plus via local Chat Qwen bridge",
+        "baseUrl": "http://127.0.0.1:8787/v1",
+        "description": "Original Qwen CLI through local bridge to chat.qwen.ai",
+        "envKey": "OPENAI_API_KEY"
+      }
+    ]
+  },
+  "security": {
+    "auth": {
+      "selectedType": "openai"
+    }
+  },
+  "tools": {
+    "approvalMode": "auto-edit"
+  },
+  "model": {
+    "name": "qwen/qwen3.6-plus"
+  },
+  "$version": 4
+}

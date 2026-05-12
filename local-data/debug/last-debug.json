@@ -1,0 +1,13 @@
+{
+  "duration_ms": 53665,
+  "error": null,
+  "finished_at": "2026-05-12T15:25:36.040137Z",
+  "request_id": "078c0cb1-266a-4387-8c03-3f68bd4c436b",
+  "requested_model": "qwen3.6-plus",
+  "session_key": "default",
+  "started_at": "2026-05-12T15:24:42.376355Z",
+  "status": 200,
+  "stream": true,
+  "upstream_model": "qwen3.6-plus",
+  "upstream_url": "http://127.0.0.1:8788/v1/chat/completions"
+}

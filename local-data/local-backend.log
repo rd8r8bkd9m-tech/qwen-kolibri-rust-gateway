@@ -1,0 +1,3 @@
+Qwen free CLI local bridge: http://127.0.0.1:8788/v1
+Upstream: https://chat.qwen.ai/api/v2
+Debug: /Users/kolibri/Downloads/qwen-kolibri-rust-gateway/local-data/private-backend/debug

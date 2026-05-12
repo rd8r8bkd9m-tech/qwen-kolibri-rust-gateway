@@ -1,0 +1,6 @@
+/target
+/.env
+/local-data/debug/*.log
+/local-data/debug/*.pid
+/.qwen-kolibri
+.DS_Store
