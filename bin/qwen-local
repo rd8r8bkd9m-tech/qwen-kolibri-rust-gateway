@@ -1,6 +1,34 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+# ANSI color codes
+RED='\033[91m'
+GREEN='\033[92m'
+YELLOW='\033[93m'
+RESET='\033[0m'
+
+# Print colorful KOLIBRI banner
+print_kolibri_banner() {
+  echo -e "${RED}█${GREEN}█${RED}█${GREEN}█${RED}█${GREEN}█${RESET}  ${RED}█${GREEN}█${RESET}  ${RED}█${GREEN}█${RESET} ${RED}█${GREEN}█${RED}█${GREEN}█${RED}█${GREEN}█${RESET} ${RED}█${GREEN}█${RED}█${GREEN}█${RESET}    ${RED}█${GREEN}█${RESET}"
+  echo -e "  ${RED}█${GREEN}█${RED}╔${GREEN}═${RED}═${GREEN}═${RED}██${GREEN}╗${RESET}${RED}██${GREEN}║${RESET}    ${RED}██${GREEN}║${RESET}${RED}██${GREEN}╔${RED}═${GREEN}═${RED}═${GREEN}═${RED}╝${RESET}${RED}████${GREEN}╗${RESET}  ${RED}██${GREEN}║${RESET}  ${GREEN}│${RESET} >_ KOLIBRI Gateway                                  ${GREEN}│${RESET}"
+  echo -e "  ${RED}██${GREEN}║${RESET}   ${RED}██${GREEN}║${RESET}${RED}██${GREEN}║${RESET} ${RED}█${GREEN}╗${RESET} ${RED}██${GREEN}║${RESET}${RED}█████${GREEN}╗${RESET}  ${RED}██${GREEN}╔${RED}██${GREEN}╗${RESET} ${RED}██${GREEN}║${RESET}  ${GREEN}│${RESET}                                                          ${GREEN}│${RESET}"
+  echo -e "  ${RED}██${GREEN}║${RESET}${RED}▄▄${GREEN} ██${GREEN}║${RESET}${RED}██${GREEN}║${RESET}${RED}███${GREEN}╗${RESET}${RED}██${GREEN}║${RESET}${RED}██${GREEN}╔${RED}═${GREEN}═${RED}╝${RESET}  ${RED}██${GREEN}║${RESET}${RED}╚██${GREEN}╗${RESET}${RED}██${GREEN}║${RESET}  ${GREEN}│${RESET} API Key | qwen3.6-plus (/model to change)                ${GREEN}│${RESET}"
+  echo -e "  ${RED}╚████${GREEN}██${RED}╔╝${RESET}${RED}╚███${GREEN}╔${RED}███${GREEN}╔╝${RESET}${RED}███████${GREEN}╗${RESET}${RED}██${GREEN}║${RESET} ${RED}╚████${GREEN}║${RESET}  ${GREEN}│${RESET} $(pwd | sed "s|$HOME|~|")                    ${GREEN}│${RESET}"
+  echo -e "   ${RED}╚══▀${GREEN}▀${RED}═╝${RESET}  ${RED}╚══╝${GREEN}╚══╝${RESET} ${RED}╚══════${GREEN}╝${RESET}${RED}╚═╝${RESET}  ${RED}╚═══${GREEN}╝${RESET}  ${GREEN}└──────────────────────────────────────────────────────────┘${RESET}"
+  echo ""
+}
+
+# Parse arguments for --no-banner flag
+NO_BANNER=0
+ARGS=()
+for arg in "$@"; do
+  if [[ "$arg" == "--no-banner" ]]; then
+    NO_BANNER=1
+  else
+    ARGS+=("$arg")
+  fi
+done
+
 SOURCE="${BASH_SOURCE[0]}"
 while [[ -L "$SOURCE" ]]; do
   DIR="$(cd -P "$(dirname "$SOURCE")" >/dev/null 2>&1 && pwd)"
@@ -9,4 +37,10 @@ while [[ -L "$SOURCE" ]]; do
 done
 
 PROJECT_DIR="$(cd -P "$(dirname "$SOURCE")/.." >/dev/null 2>&1 && pwd)"
-exec "$PROJECT_DIR/scripts/run_qwen_code.sh" "$@"
+
+# Print banner unless disabled
+if [[ $NO_BANNER -eq 0 ]]; then
+  print_kolibri_banner
+fi
+
+exec "$PROJECT_DIR/scripts/run_qwen_code.sh" "${ARGS[@]}"

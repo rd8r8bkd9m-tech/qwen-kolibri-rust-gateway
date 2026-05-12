@@ -148,6 +148,27 @@ The wrapper:
 - creates isolated Qwen settings under `.qwen-kolibri/settings.json`;
 - runs original `qwen` directly without `script | python3`.
 
+### Custom KOLIBRI Banner
+
+The `bin/qwen-local` wrapper displays a colorful KOLIBRI banner before launching Qwen Code:
+
+```
+█▀█▀█▀█  ██  ██ █▀█▀█▀█ █▀█▀    ██
+  ██╔═══██╗██║    ██║██╔════╝████╗  ██║  │ >_ KOLIBRI Gateway                                  │
+  ██║   ██║██║ █╗ ██║█████╗  ██╔██╗ ██║  │                                                          │
+  ██║▄▄ ██║██║███╗██║██╔══╝  ██║╚██╗██║  │ API Key | qwen3.6-plus (/model to change)                │
+  ╚██████╔╝╚███╔███╔╝███████╗██║ ╚████║  │ ~/your/project                    │
+   ╚══▀▀═╝  ╚══╝╚══╝ ╚══════╝╚═╝  ╚═══╝  └──────────────────────────────────────────────────────────┘
+```
+
+Colors: red (K, L, B), green (O, I), yellow (I, R) via ANSI escape codes.
+
+**Disable banner**: use `--no-banner` flag:
+
+```bash
+qwen-local --no-banner [other args]
+```
+
 ## Benchmark
 
 ```bash
